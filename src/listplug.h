@@ -18,8 +18,13 @@
 #define lcp_ascii        8
 #define lcp_variable     12
 #define lcp_forceshow    16
-#define lcp_fitlargeronly 64
-#define lcp_center        128
+#define lcp_fitlargeronly 32
+#define lcp_center        64
+#define lcp_darkmode      128   // Total Commander runs in dark mode
+#define lcp_darkmodenative 256  // ... and the plugin may use native dark controls
+
+// The values follow Total Commander's listplug.h, as mirrored by Double
+// Commander's sdk/wlxplugin.pas. Nothing in TCOfficeView reads them yet.
 
 // Commands
 #define lc_copy        1
