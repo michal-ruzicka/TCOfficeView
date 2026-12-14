@@ -737,8 +737,12 @@ void __stdcall ListSetDefaultParams(ListDefaultParamStruct* dps)
 
 int __stdcall ListSendCommand(HWND /*ListWin*/, int /*Command*/, int /*Parameter*/)
 {
-    // Zoom / print / find / copy not yet wired through to the host.
-    return 0;
+    // None of the commands (lc_copy, lc_selectall, lc_newparams,
+    // lc_setpercent) is wired through to the host yet, so none is
+    // reported as done: answering LISTPLUGIN_OK to lc_copy would tell
+    // Total Commander that the selection is on the clipboard when the
+    // clipboard was never touched.
+    return LISTPLUGIN_ERROR;
 }
 
 // ---------------------------------------------------------------------------

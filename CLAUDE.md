@@ -626,8 +626,9 @@ Known limitations / caveats:
 
 - Prefer `IInitializeWithStream` over `IInitializeWithFile` where supported;
   it would later let us preview files from inside archives.
-- `ListSendCommand` is a stub. Print / find / copy from TC's Lister menu
-  could be wired through to the host.
+- `ListSendCommand` is a stub answering `LISTPLUGIN_ERROR` (never claim a
+  command was done when it was not). Print / find / copy from TC's Lister
+  menu could be wired through to the host.
 - Persistent host process pooling — currently one host per Lister session.
   Reuse via `ListLoadNextW` is implemented; cross-session pooling is not.
 - Release workflow automation (GitHub Actions triggered by `v*` tags).

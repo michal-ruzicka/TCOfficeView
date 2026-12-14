@@ -41,6 +41,9 @@
 //                           the next configured Lister plugin or its
 //                           built-in viewer.
 //
+// ListSendCommand answers with the same two values: LISTPLUGIN_OK when
+// the command was carried out, LISTPLUGIN_ERROR otherwise.
+//
 // Note: these constants are NOT in TC's stock listplug.h — they live
 // only in the prose documentation — but the numeric convention is
 // what TC enforces at run time.

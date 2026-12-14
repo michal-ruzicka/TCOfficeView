@@ -384,7 +384,9 @@ drag.
   active. Successive previews in the same Lister session reuse the same
   host; cross-session pooling is not implemented.
 - **`ListSendCommand` is a stub.** Print / find / copy from TC's Lister
-  menu are not yet wired through to the host. Most preview handlers
+  menu are not yet wired through to the host; it answers every command
+  with `LISTPLUGIN_ERROR` so that Total Commander is not told a copy
+  happened. Most preview handlers
   expose their own context menus inside the preview area, so this is
   rarely noticed in practice.
 

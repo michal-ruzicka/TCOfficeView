@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **Copy from Lister's menu no longer pretends to succeed.** The plugin
+  does not implement Lister's copy and select-all commands yet (use the
+  preview's own context menu), but it answered them as if it had carried
+  them out, so Total Commander assumed the selection was on the
+  clipboard. It now reports them as not done.
+
 ## [v2.4.1] – 2026-11-11
 
 ### Added
